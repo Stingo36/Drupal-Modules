@@ -1,0 +1,7 @@
+name: 'NCBS Auto Role Assign'
+type: module
+description: 'Upload a CSV of users and assign them a role.'
+core_version_requirement: ^10
+package: Custom
+dependencies:
+  - user

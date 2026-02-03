@@ -1,0 +1,7 @@
+ncbs_autoroleassign.import_form:
+  path: '/admin/config/ncbs/import-users'
+  defaults:
+    _form: '\Drupal\ncbs_autoroleassign\Form\UserImportForm'
+    _title: 'Import Users'
+  requirements:
+    _permission: 'administer users'

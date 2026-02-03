@@ -1,0 +1,15 @@
+# Creates the "NCBS" section
+system.admin_config_ncbs:
+  title: 'NCBS'
+  description: 'Custom NCBS configuration tools.'
+  parent: system.admin_config
+  route_name: ncbs_autoroleassign.import_form  # 🔥 use an actual working form route
+  weight: 100
+
+# Link inside NCBS section
+ncbs_autoroleassign.import_users:
+  title: 'Import Users'
+  description: 'Upload a CSV of users and assign them roles.'
+  parent: system.admin_config_ncbs
+  route_name: ncbs_autoroleassign.import_form
+  weight: 0
